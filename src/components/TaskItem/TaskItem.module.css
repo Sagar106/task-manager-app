@@ -1,0 +1,104 @@
+.card {
+  padding: 16px 8px 16px 8px;
+  border-bottom: 1px solid #dddddd;
+  margin: 0px 16px 0px 16px;
+  cursor: pointer;
+}
+
+.taskTitle {
+  color: #034ea2;
+  font-weight: 600;
+  font-size: 18px;
+}
+
+.card:hover {
+  background-color: #f7f7f7;
+}
+
+.headingContainer {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.leftSection {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.avatar {
+  width: 36px;
+  height: 36px;
+  border-radius: 50%;
+  background-color: white;
+  color: #034ea2;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-weight: 600;
+  font-size: 14px;
+  border: 1px solid #034ea2;
+}
+
+.taskTitle {
+  font-size: 18px;
+  font-weight: 600;
+}
+
+.completedText {
+  text-decoration: line-through;
+}
+
+.buttonContainer {
+  display: flex;
+  justify-content: end;
+}
+
+.buttonContainer button {
+  margin-left: 10px;
+  border: none;
+  background-color: transparent;
+  padding: 0px;
+}
+
+.editBtn {
+  font-size: 28px;
+  cursor: pointer;
+  color: #034ea2;
+  margin-top: 5px;
+}
+
+.delBtn {
+  font-size: 20px;
+  cursor: pointer;
+  color: #e32a34;
+}
+
+.editBtn:hover {
+  color: gray;
+}
+
+.delBtn:hover {
+  color: gray;
+}
+
+.statusDot {
+  width: 10px;
+  height: 10px;
+  border-radius: 50%;
+  display: inline-block;
+  margin-right: 10px;
+}
+
+.greenDot {
+  background-color: #22c55e; /* completed */
+}
+
+.pendingDot {
+  background-color: #facc15; /* pending / in-progress */
+}
+
+.status {
+  color: #231f20;
+}
