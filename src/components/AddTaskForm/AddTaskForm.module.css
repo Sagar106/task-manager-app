@@ -85,7 +85,24 @@
   padding: 20px;
 }
 
-.errorMsg {
-  color: #e32a34;
-  align-items: left;
+.errorMsg p {
+  width: 620px;
+  text-align: left;
+  color: #ef4444;
+  margin-top: 10px;
+  font-size: 14px;
+}
+
+@media (max-width: 600px) {
+  .formContainer input {
+    width: 400px;
+  }
+
+  .buttonContainer {
+    width: 420px;
+  }
+
+  .errorMsg p {
+    width: 420px;
+  }
 }

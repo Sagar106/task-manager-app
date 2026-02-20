@@ -52,3 +52,9 @@
 .pending {
   background: #facc15;
 }
+
+@media (max-width: 600px) {
+  .wrapper {
+    width: 420px;
+  }
+}

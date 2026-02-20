@@ -43,7 +43,11 @@ const AddTaskForm = ({
           placeholder="Enter the title"
           onChange={(e) => setInput(e.target.value)}
         />
-        {errorMsg && <p className={styles.errorMsg}>{errorMsg}</p>}
+        {errorMsg && (
+          <div className={styles.errorMsg}>
+            <p>{errorMsg}</p>
+          </div>
+        )}
         {initialValue && (
           <StatusDropdown value={completed} onChange={setCompleted} />
         )}
